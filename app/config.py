@@ -3,7 +3,7 @@ import os
 
 OWNER_NAME = os.environ.get("OWNER_NAME", "Jordan Steve")
 LAB_NAME = os.environ.get(
-    "LAB_NAME", "Delivering Order System Updates Safely for Onward Logistics"
+    "LAB_NAME", "Delivering Order System Updates Safely for Onward Logistics version 1"
 )
 # Set at build or install time to the Git commit, so every page shows which
 # release served it.
